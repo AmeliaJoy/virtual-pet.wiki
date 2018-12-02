@@ -1,0 +1,1 @@
+Welcome to the virtual-pet wiki! This is a fun game with save files. It's a text game that is incomplete, however.
