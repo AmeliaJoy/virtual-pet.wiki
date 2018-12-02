@@ -1,0 +1,1 @@
+You may use my code and improve upon it, as long as you share the updates with me. You may not repost it regardless of how many revisions you've done. This goes for all websites.
